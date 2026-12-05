@@ -1,5 +1,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=sx864&color=661022&style=flat&label=REBELS">
+<b>Your sx8/triple reactive stereotypes don't concern me don't bring that bs near me.</b>
 <img align="left" src="https://file.garden/asLswHiNr89tkTQi/SXeight" height= "580">
   </a>
 </p>
