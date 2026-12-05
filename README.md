@@ -1,5 +1,4 @@
- </a>
-</p>
+
 <img src="https://komarev.com/ghpvc/?username=sx864&color=661022&style=flat&label=REBELS">
 <img align="left" src="https://file.garden/asLswHiNr89tkTQi/SXeight" height= "580">
   </a>
@@ -21,3 +20,8 @@ Then I'll raise you like a phoenix!<br></b>
    </tr>
 </table>
 <img src="https://file.garden/asLswHiNr89tkTQi/Sexual864" width="300"><br>
+<details>
+<summary>💥</summary>
+sx/sp 8w7 ESTP 864 choleric-dominant
+Yes I am triple reactive don't worry<br> I don't bite too much. I'm usually pretty chill unless you somehow piss me off. Dont be a bitch and I wont be a bitch
+
